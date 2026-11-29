@@ -178,6 +178,15 @@ article h2 { margin-top: 1.25rem; }
 .slot figcaption { margin: 0; }
 .slot a { color: var(--note-ink); }
 
+.plate { margin: 1rem 0 1.25rem; }
+.plate img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: var(--slip); }
+.plate figcaption { font-family: var(--sans); font-size: .8rem; line-height: 1.5; color: #4B463E; margin-top: .45rem; }
+.plate.single { max-width: 21rem; }
+.plate.single.wide { max-width: 34rem; }
+.plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.25rem; max-width: 44rem; }
+.plates .plate { margin: 0; }
+@media (max-width: 640px) { .plates { grid-template-columns: 1fr; } .plates .plate { max-width: 20rem; } }
+
 /* ---------- drafting notes ---------- */
 .todo {
   background: var(--note-bg);
