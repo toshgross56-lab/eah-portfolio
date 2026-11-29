@@ -7,8 +7,6 @@
   --glaze-light: #C8D69A;
   --iron: #8A4B24;
   --rule: #C4C9B6;
-  --note-bg: #FBF1C7;
-  --note-ink: #3A2F00;
   --serif: "Libre Caslon Text", "Iowan Old Style", Georgia, serif;
   --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
@@ -162,22 +160,6 @@ a:focus-visible, summary:focus-visible {
 /* ---------- gallery ---------- */
 article { border-top: 1px solid var(--rule); padding-top: .5rem; margin-top: 2.5rem; max-width: 44rem; }
 article h2 { margin-top: 1.25rem; }
-.slot {
-  margin: 1rem 0 1.25rem;
-  padding: 1.1rem 1.25rem;
-  min-height: 9rem;
-  display: flex;
-  align-items: center;
-  border: 2px dashed #8A6D00;
-  background: var(--note-bg);
-  color: var(--note-ink);
-  font-family: var(--sans);
-  font-size: .88rem;
-  line-height: 1.5;
-}
-.slot figcaption { margin: 0; }
-.slot a { color: var(--note-ink); }
-
 .plate { margin: 1rem 0 1.25rem; }
 .plate img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); background: var(--slip); }
 .plate figcaption { font-family: var(--sans); font-size: .8rem; line-height: 1.5; color: #4B463E; margin-top: .45rem; }
@@ -186,26 +168,6 @@ article h2 { margin-top: 1.25rem; }
 .plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 1.25rem; max-width: 44rem; }
 .plates .plate { margin: 0; }
 @media (max-width: 640px) { .plates { grid-template-columns: 1fr; } .plates .plate { max-width: 20rem; } }
-
-/* ---------- drafting notes ---------- */
-.todo {
-  background: var(--note-bg);
-  color: var(--note-ink);
-  border-left: 5px solid #8A6D00;
-  padding: .6rem .9rem;
-  font-family: var(--sans);
-  font-size: .88rem;
-  line-height: 1.55;
-}
-.todo-inline {
-  background: var(--note-bg);
-  color: var(--note-ink);
-  font-family: var(--sans);
-  font-size: .85em;
-  padding: .05em .35em;
-  border-bottom: 2px dashed #8A6D00;
-}
-.todo a, .todo-inline a { color: var(--note-ink); }
 
 /* ---------- analysis ---------- */
 details.src { border-top: 1px solid var(--rule); padding: .25rem 0 1rem; margin-top: 1.5rem; }
@@ -276,5 +238,4 @@ ul.plain li { margin-bottom: .45rem; }
   .side, .pager, .skip { display: none; }
   .frame { display: block; }
   body { background: #fff; }
-  .todo, .todo-inline, .slot { background: none; }
 }
